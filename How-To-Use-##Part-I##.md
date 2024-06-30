@@ -37,3 +37,14 @@ Now after that you probably want to print this file already so let's get to that
 So, you should remember what the 'file' does and also to add a dot/period after so let's get to the other stuff, the 'print_file()' you might be
 able to tell what that does but that really just is a function telling python to print what's inside of it and now make sure your file name is
 in the '()' and also in quotes.
+
+
+
+Ok, so now that you passed Making a file Let's work on opening a file. So here's some code:
+
+> file = Open_File(file name (in quotes))
+
+So, you probably remember what 'file' is. But what the 'Open_File()' is a function telling python to open a file and in the '()' put the file name of what file you want to open in quotes. So this will be quicker because everything else is the same like writing to a file and printing it and
+that stuff but there is one thing different that only works for 'Open_File()' and that's the 'clone()'. Here's the code:
+
+> file.clone(file name (in quotes))
