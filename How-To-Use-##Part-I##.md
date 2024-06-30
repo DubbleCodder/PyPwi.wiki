@@ -45,6 +45,10 @@ Ok, so now that you passed Making a file Let's work on opening a file. So here's
 > file = Open_File(file name (in quotes))
 
 So, you probably remember what 'file' is. But what the 'Open_File()' is a function telling python to open a file and in the '()' put the file name of what file you want to open in quotes. So this will be quicker because everything else is the same like writing to a file and printing it and
-that stuff but there is one thing different that only works for 'Open_File()' and that's the 'clone()'. Here's the code:
+that stuff but there is one thing different that only works for 'Open_File()' and that's the 'clear()'. Here's the code:
 
-> file.clone(file name (in quotes))
+> file.clear(file name (in quotes))
+
+
+So, the 'clear()' is a function telling python to clear the file. In the '()' put the file name in quotes and it will clear the data. Oh, and
+put this before the 'close()'.
